@@ -1,0 +1,21 @@
+{
+  "name": "clay-project-api",
+  "version": "1.0.0",
+  "description": "",
+  "main": "clayApi.js",
+  "type": "module",
+  "scripts": {
+    "start": "node clayApi.js",
+    "dev": "nodemon clayApi.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@google/genai": "^2.16.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
+  },
+  "keywords": []
+}
