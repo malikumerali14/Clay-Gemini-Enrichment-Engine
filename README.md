@@ -1,6 +1,6 @@
-Project Title: Clay Gemini Enrichment Engine
-
-Stack Used: Clay, HubSpot, Express, Node.js, Instantly, Gemini API
+**Project Title: Clay Gemini Enrichment Engine
+**
+**Stack Used**: Clay, HubSpot, Express, Node.js, Instantly, Gemini API
 
 Architecture Highlights: Ingestion Layer: Clay (Firmographic enrichment) -> Custom Express API Gateway.
 AI Analysis: Google Gemini API (gemini-3.6-flash) with structured schema output to classify prospects with its ICP score. 
